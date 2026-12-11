@@ -50,6 +50,7 @@
     "section1_title": "A bilingual business, grounded in the Canadian system.",
     "section1_p1": "Andjix Consulting Inc. is a federally incorporated company based in Ottawa, specializing in income tax returns for individuals, families, newcomers and self-employed people. Returns are prepared by professionals with university training in taxation and business law, who know Canadian administrative and tax processes and the needs of newcomers well.",
     "section1_p2": "Andjix is part of a network of partner professionals, which allows it to refer you to the right expertise when your situation calls for it.",
+    "section1_p3": "Andjix is registered with the Canada Revenue Agency's electronic filing service (EFILE).",
     "pillars_title": "Three complementary areas.",
     "p1_title": "Administration",
     "p1_desc": "Operational experience of Canadian administration. Knowledge of administrative and tax processes in Canada.",
@@ -363,10 +364,10 @@
     "plan1_desc": "Single employee or student: T1, slips, basic credits.",
     "plan2_name": "Family",
     "plan2_desc": "Two coordinated returns, benefits, child care expenses.",
-    "plan2_price": "From $150",
+    "plan2_price": "From $150 + HST",
     "plan3_name": "Newcomer",
     "plan3_desc": "Arrival date, world income, setting up credits and benefits.",
-    "plan3_price": "From $110",
+    "plan3_price": "From $110 + HST",
     "plan4_name": "Self-employed",
     "plan4_desc": "T1 and T2125, expenses, vehicle, GST/HST reminder.",
     "plan4_price": "Fixed price confirmed after the meeting",
@@ -400,7 +401,7 @@
     "final_title": "Ready for tax season? Book early.",
     "final_lede": "Files booked before the season opens are handled first.",
     "final_cta": "Book my free meeting",
-    "plan1_price": "$70"
+    "plan1_price": "$70 + HST"
   },
   "impots": {
     "title": "Tax returns",
